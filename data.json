@@ -1,130 +1,1670 @@
 {
   "projects": [
-    {"key": "xmegle", "label": "xmegle", "ticker": "xmg", "color": "#2563eb"},
-    {"key": "omewin", "label": "omewin", "ticker": "win", "color": "#dc2626"},
-    {"key": "titispin", "label": "titispin", "ticker": "tsp", "color": "#16a34a"},
-    {"key": "juzzy_fun", "label": "juzzy_fun", "ticker": "juz", "color": "#d97706"},
-    {"key": "Hotmegle", "label": "Hotmegle", "ticker": "hot", "color": "#9333ea"},
-    {"key": "Flimster", "label": "Flimster", "ticker": "flm", "color": "#0891b2"},
-    {"key": "omeglePub", "label": "ompub", "ticker": "pub", "color": "#e11d48"},
-    {"key": "omegleRed", "label": "omred", "ticker": "ord", "color": "#65a30d"},
-    {"key": "monkeyChat", "label": "monkeyChat", "ticker": "mnk", "color": "#ea580c"}
+    {
+      "key": "xmegle",
+      "label": "xmegle",
+      "ticker": "xmg",
+      "color": "#2563eb"
+    },
+    {
+      "key": "omewin",
+      "label": "omewin",
+      "ticker": "win",
+      "color": "#dc2626"
+    },
+    {
+      "key": "titispin",
+      "label": "titispin",
+      "ticker": "tsp",
+      "color": "#16a34a"
+    },
+    {
+      "key": "juzzy_fun",
+      "label": "juzzy_fun",
+      "ticker": "juz",
+      "color": "#d97706"
+    },
+    {
+      "key": "Hotmegle",
+      "label": "Hotmegle",
+      "ticker": "hot",
+      "color": "#9333ea"
+    },
+    {
+      "key": "Flimster",
+      "label": "Flimster",
+      "ticker": "flm",
+      "color": "#0891b2"
+    },
+    {
+      "key": "omeglePub",
+      "label": "ompub",
+      "ticker": "pub",
+      "color": "#e11d48"
+    },
+    {
+      "key": "omegleRed",
+      "label": "omred",
+      "ticker": "ord",
+      "color": "#65a30d"
+    },
+    {
+      "key": "monkeyChat",
+      "label": "monkeyChat",
+      "ticker": "mnk",
+      "color": "#ea580c"
+    }
   ],
   "days": [
-    {"date": "2026-08-29", "values": {"xmegle": 3468, "omewin": 1751, "titispin": 857, "juzzy_fun": 220, "Hotmegle": 3467, "Flimster": null, "omeglePub": 743, "omegleRed": 923, "monkeyChat": 106}},
-    {"date": "2026-08-30", "values": {"xmegle": 3605, "omewin": 1716, "titispin": 968, "juzzy_fun": 272, "Hotmegle": 3213, "Flimster": null, "omeglePub": 1273, "omegleRed": 892, "monkeyChat": 113}},
-    {"date": "2026-08-31", "values": {"xmegle": 4435, "omewin": 1680, "titispin": 996, "juzzy_fun": 210, "Hotmegle": 3052, "Flimster": null, "omeglePub": 1519, "omegleRed": 998, "monkeyChat": 118}},
-    {"date": "2026-09-01", "values": {"xmegle": 4081, "omewin": 1485, "titispin": 924, "juzzy_fun": 201, "Hotmegle": 2849, "Flimster": null, "omeglePub": 1472, "omegleRed": 912, "monkeyChat": 117}},
-    {"date": "2026-09-02", "values": {"xmegle": 4062, "omewin": 1602, "titispin": 1026, "juzzy_fun": 201, "Hotmegle": 2810, "Flimster": null, "omeglePub": 1319, "omegleRed": 844, "monkeyChat": 139}},
-    {"date": "2026-09-03", "values": {"xmegle": 3803, "omewin": 1463, "titispin": 1025, "juzzy_fun": 240, "Hotmegle": 2751, "Flimster": null, "omeglePub": 1510, "omegleRed": 935, "monkeyChat": 141}},
-    {"date": "2026-09-04", "values": {"xmegle": 3920, "omewin": 1330, "titispin": 979, "juzzy_fun": 266, "Hotmegle": 2964, "Flimster": null, "omeglePub": 1454, "omegleRed": 945, "monkeyChat": 123}},
-    {"date": "2026-09-05", "values": {"xmegle": 4129, "omewin": 1541, "titispin": 1062, "juzzy_fun": 253, "Hotmegle": 2873, "Flimster": null, "omeglePub": 1645, "omegleRed": 943, "monkeyChat": 116}},
-    {"date": "2026-09-06", "values": {"xmegle": 3935, "omewin": 1711, "titispin": 1250, "juzzy_fun": 291, "Hotmegle": 2856, "Flimster": null, "omeglePub": 1737, "omegleRed": 938, "monkeyChat": 105}},
-    {"date": "2026-09-07", "values": {"xmegle": 5361, "omewin": 1636, "titispin": 1116, "juzzy_fun": 240, "Hotmegle": 2765, "Flimster": null, "omeglePub": 1535, "omegleRed": 891, "monkeyChat": 92}},
-    {"date": "2026-09-08", "values": {"xmegle": 5361, "omewin": 1664, "titispin": 1249, "juzzy_fun": 252, "Hotmegle": 2782, "Flimster": null, "omeglePub": 1125, "omegleRed": 912, "monkeyChat": 104}},
-    {"date": "2026-09-09", "values": {"xmegle": 4237, "omewin": 1569, "titispin": 1160, "juzzy_fun": 273, "Hotmegle": 2958, "Flimster": null, "omeglePub": 1090, "omegleRed": 806, "monkeyChat": 74}},
-    {"date": "2026-09-10", "values": {"xmegle": 3928, "omewin": 1487, "titispin": 1138, "juzzy_fun": 259, "Hotmegle": 2995, "Flimster": null, "omeglePub": 914, "omegleRed": 785, "monkeyChat": 86}},
-    {"date": "2026-09-11", "values": {"xmegle": 3760, "omewin": 1275, "titispin": 1157, "juzzy_fun": 261, "Hotmegle": 2768, "Flimster": null, "omeglePub": 864, "omegleRed": 900, "monkeyChat": 63}},
-    {"date": "2026-09-12", "values": {"xmegle": 3801, "omewin": 1306, "titispin": 1263, "juzzy_fun": 301, "Hotmegle": 2619, "Flimster": 3, "omeglePub": 953, "omegleRed": 849, "monkeyChat": 69}},
-    {"date": "2026-09-13", "values": {"xmegle": 4059, "omewin": 1362, "titispin": 1401, "juzzy_fun": 291, "Hotmegle": 2672, "Flimster": 4, "omeglePub": 989, "omegleRed": 863, "monkeyChat": 85}},
-    {"date": "2026-09-14", "values": {"xmegle": 3971, "omewin": 1542, "titispin": 1280, "juzzy_fun": 306, "Hotmegle": 2745, "Flimster": 4, "omeglePub": 869, "omegleRed": 873, "monkeyChat": 101}},
-    {"date": "2026-09-15", "values": {"xmegle": 3884, "omewin": 1370, "titispin": 1420, "juzzy_fun": 352, "Hotmegle": 2809, "Flimster": 21, "omeglePub": 816, "omegleRed": 933, "monkeyChat": 94}},
-    {"date": "2026-09-16", "values": {"xmegle": 4590, "omewin": 1388, "titispin": 1296, "juzzy_fun": 327, "Hotmegle": 2620, "Flimster": 70, "omeglePub": 900, "omegleRed": 1092, "monkeyChat": 157}},
-    {"date": "2026-09-17", "values": {"xmegle": 4184, "omewin": 1435, "titispin": 1349, "juzzy_fun": 308, "Hotmegle": 2532, "Flimster": 55, "omeglePub": 875, "omegleRed": 1030, "monkeyChat": 194}},
-    {"date": "2026-09-18", "values": {"xmegle": 3793, "omewin": 1292, "titispin": 1266, "juzzy_fun": 305, "Hotmegle": 2563, "Flimster": 92, "omeglePub": 845, "omegleRed": 897, "monkeyChat": 209}},
-    {"date": "2026-09-19", "values": {"xmegle": 3895, "omewin": 1458, "titispin": 1193, "juzzy_fun": 314, "Hotmegle": 2859, "Flimster": 112, "omeglePub": 1171, "omegleRed": 927, "monkeyChat": 150}},
-    {"date": "2026-09-20", "values": {"xmegle": 3951, "omewin": 1444, "titispin": 1314, "juzzy_fun": 433, "Hotmegle": 2829, "Flimster": 126, "omeglePub": 1262, "omegleRed": 873, "monkeyChat": 201}},
-    {"date": "2026-09-21", "values": {"xmegle": 4046, "omewin": 1375, "titispin": 1457, "juzzy_fun": 433, "Hotmegle": 3103, "Flimster": 128, "omeglePub": 1185, "omegleRed": 809, "monkeyChat": 196}},
-    {"date": "2026-09-22", "values": {"xmegle": 4060, "omewin": 1340, "titispin": 1262, "juzzy_fun": 431, "Hotmegle": 3171, "Flimster": 110, "omeglePub": 1121, "omegleRed": 900, "monkeyChat": 177}},
-    {"date": "2026-09-23", "values": {"xmegle": 3838, "omewin": 1189, "titispin": 1237, "juzzy_fun": 369, "Hotmegle": 2935, "Flimster": 139, "omeglePub": 1260, "omegleRed": 837, "monkeyChat": 164}},
-    {"date": "2026-09-24", "values": {"xmegle": 3908, "omewin": 1236, "titispin": 1288, "juzzy_fun": 425, "Hotmegle": 2560, "Flimster": 164, "omeglePub": 1174, "omegleRed": 940, "monkeyChat": 163}},
-    {"date": "2026-09-25", "values": {"xmegle": 3950, "omewin": 1136, "titispin": 1172, "juzzy_fun": 371, "Hotmegle": 2468, "Flimster": 194, "omeglePub": 1193, "omegleRed": 918, "monkeyChat": 188}},
-    {"date": "2026-09-26", "values": {"xmegle": 3623, "omewin": 1070, "titispin": 1063, "juzzy_fun": 390, "Hotmegle": 2307, "Flimster": 152, "omeglePub": 1275, "omegleRed": 897, "monkeyChat": 220}},
-    {"date": "2026-09-27", "values": {"xmegle": 4242, "omewin": 1021, "titispin": 1356, "juzzy_fun": 474, "Hotmegle": 2648, "Flimster": 176, "omeglePub": 1335, "omegleRed": 971, "monkeyChat": 226}},
-    {"date": "2026-09-28", "values": {"xmegle": 4283, "omewin": 1131, "titispin": 1265, "juzzy_fun": 669, "Hotmegle": 2748, "Flimster": 190, "omeglePub": 1275, "omegleRed": 1037, "monkeyChat": 227}},
-    {"date": "2026-09-29", "values": {"xmegle": 3914, "omewin": 1071, "titispin": 1246, "juzzy_fun": 533, "Hotmegle": 2487, "Flimster": 240, "omeglePub": 1116, "omegleRed": 1027, "monkeyChat": 239}},
-    {"date": "2026-09-30", "values": {"xmegle": 3928, "omewin": 965, "titispin": 1253, "juzzy_fun": 568, "Hotmegle": 2653, "Flimster": 195, "omeglePub": 1133, "omegleRed": 1113, "monkeyChat": 206}},
-    {"date": "2026-10-01", "values": {"xmegle": 3703, "omewin": 937, "titispin": 1222, "juzzy_fun": 502, "Hotmegle": 2724, "Flimster": 232, "omeglePub": 1190, "omegleRed": 1058, "monkeyChat": 202}},
-    {"date": "2026-10-02", "values": {"xmegle": 3782, "omewin": 903, "titispin": 1062, "juzzy_fun": 506, "Hotmegle": 2753, "Flimster": 235, "omeglePub": 1063, "omegleRed": 1039, "monkeyChat": 179}},
-    {"date": "2026-10-03", "values": {"xmegle": 3881, "omewin": 1056, "titispin": 1238, "juzzy_fun": 521, "Hotmegle": 2826, "Flimster": 274, "omeglePub": 1037, "omegleRed": 1130, "monkeyChat": 244}},
-    {"date": "2026-10-04", "values": {"xmegle": 5156, "omewin": 1207, "titispin": 1242, "juzzy_fun": 476, "Hotmegle": 2885, "Flimster": 386, "omeglePub": 957, "omegleRed": 1196, "monkeyChat": 273}},
-    {"date": "2026-10-05", "values": {"xmegle": 5217, "omewin": 1156, "titispin": 1211, "juzzy_fun": 577, "Hotmegle": 2941, "Flimster": 389, "omeglePub": 909, "omegleRed": 1050, "monkeyChat": 316}},
-    {"date": "2026-10-06", "values": {"xmegle": 5015, "omewin": 959, "titispin": 1088, "juzzy_fun": 463, "Hotmegle": 2691, "Flimster": 289, "omeglePub": 873, "omegleRed": 975, "monkeyChat": 269}},
-    {"date": "2026-10-07", "values": {"xmegle": 5065, "omewin": 913, "titispin": 1097, "juzzy_fun": 470, "Hotmegle": 2746, "Flimster": 306, "omeglePub": 893, "omegleRed": 1113, "monkeyChat": 356}},
-    {"date": "2026-10-08", "values": {"xmegle": 4022, "omewin": 991, "titispin": 959, "juzzy_fun": 445, "Hotmegle": 2526, "Flimster": 253, "omeglePub": 775, "omegleRed": 1175, "monkeyChat": 272}},
-    {"date": "2026-10-09", "values": {"xmegle": 4085, "omewin": 882, "titispin": 922, "juzzy_fun": 422, "Hotmegle": 2476, "Flimster": 239, "omeglePub": 806, "omegleRed": 1132, "monkeyChat": 248}},
-    {"date": "2026-10-10", "values": {"xmegle": 4718, "omewin": 892, "titispin": 828, "juzzy_fun": 428, "Hotmegle": 2357, "Flimster": 215, "omeglePub": 743, "omegleRed": 997, "monkeyChat": 320}},
-    {"date": "2026-10-11", "values": {"xmegle": 4524, "omewin": 1002, "titispin": 969, "juzzy_fun": 418, "Hotmegle": 2378, "Flimster": 281, "omeglePub": 777, "omegleRed": 1011, "monkeyChat": 299}},
-    {"date": "2026-10-12", "values": {"xmegle": 3954, "omewin": 1018, "titispin": 952, "juzzy_fun": 385, "Hotmegle": 2413, "Flimster": 339, "omeglePub": 903, "omegleRed": 1194, "monkeyChat": 296}},
-    {"date": "2026-10-13", "values": {"xmegle": 5148, "omewin": 1010, "titispin": 944, "juzzy_fun": 382, "Hotmegle": 2448, "Flimster": 366, "omeglePub": 983, "omegleRed": 1149, "monkeyChat": 339}},
-    {"date": "2026-10-14", "values": {"xmegle": 5218, "omewin": 961, "titispin": 925, "juzzy_fun": 373, "Hotmegle": 2390, "Flimster": 318, "omeglePub": 866, "omegleRed": 1243, "monkeyChat": 314}},
-    {"date": "2026-10-15", "values": {"xmegle": 4901, "omewin": 890, "titispin": 1047, "juzzy_fun": 397, "Hotmegle": 2469, "Flimster": 354, "omeglePub": 949, "omegleRed": 1213, "monkeyChat": 239}},
-    {"date": "2026-10-16", "values": {"xmegle": 4559, "omewin": 841, "titispin": 712, "juzzy_fun": 287, "Hotmegle": 2482, "Flimster": 395, "omeglePub": 856, "omegleRed": 1096, "monkeyChat": 224}},
-    {"date": "2026-10-17", "values": {"xmegle": 4184, "omewin": 790, "titispin": 450, "juzzy_fun": 219, "Hotmegle": 2588, "Flimster": 218, "omeglePub": 913, "omegleRed": 1074, "monkeyChat": 191}},
-    {"date": "2026-10-18", "values": {"xmegle": 4292, "omewin": 988, "titispin": 496, "juzzy_fun": 186, "Hotmegle": 2618, "Flimster": 274, "omeglePub": 913, "omegleRed": 1264, "monkeyChat": 208}},
-    {"date": "2026-10-19", "values": {"xmegle": 4600, "omewin": 1193, "titispin": 588, "juzzy_fun": 178, "Hotmegle": 2609, "Flimster": 319, "omeglePub": 901, "omegleRed": 1135, "monkeyChat": 226}},
-    {"date": "2026-10-20", "values": {"xmegle": 4472, "omewin": 962, "titispin": 566, "juzzy_fun": 184, "Hotmegle": 2448, "Flimster": 349, "omeglePub": 847, "omegleRed": 1188, "monkeyChat": 188}},
-    {"date": "2026-10-21", "values": {"xmegle": 4574, "omewin": 806, "titispin": 528, "juzzy_fun": 209, "Hotmegle": 2557, "Flimster": 454, "omeglePub": 864, "omegleRed": 1209, "monkeyChat": 299}},
-    {"date": "2026-10-22", "values": {"xmegle": 4576, "omewin": 773, "titispin": 614, "juzzy_fun": 222, "Hotmegle": 2675, "Flimster": 465, "omeglePub": 931, "omegleRed": 1137, "monkeyChat": 221}},
-    {"date": "2026-10-23", "values": {"xmegle": 4986, "omewin": 893, "titispin": 567, "juzzy_fun": 257, "Hotmegle": 2801, "Flimster": 509, "omeglePub": 1011, "omegleRed": 1086, "monkeyChat": 304}},
-    {"date": "2026-10-24", "values": {"xmegle": 4845, "omewin": 1475, "titispin": 603, "juzzy_fun": 257, "Hotmegle": 2909, "Flimster": 464, "omeglePub": 1046, "omegleRed": 1178, "monkeyChat": 320}},
-    {"date": "2026-10-25", "values": {"xmegle": 4905, "omewin": 1291, "titispin": 608, "juzzy_fun": 271, "Hotmegle": 1630, "Flimster": 635, "omeglePub": 951, "omegleRed": 1164, "monkeyChat": 276}},
-    {"date": "2026-10-26", "values": {"xmegle": 5076, "omewin": 888, "titispin": 633, "juzzy_fun": 275, "Hotmegle": 1674, "Flimster": 640, "omeglePub": 1199, "omegleRed": 1451, "monkeyChat": 318}},
-    {"date": "2026-10-27", "values": {"xmegle": 5122, "omewin": 953, "titispin": 671, "juzzy_fun": 271, "Hotmegle": 1628, "Flimster": 738, "omeglePub": 1227, "omegleRed": 1441, "monkeyChat": 374}},
-    {"date": "2026-10-28", "values": {"xmegle": 5178, "omewin": 1075, "titispin": 759, "juzzy_fun": 313, "Hotmegle": 1691, "Flimster": 861, "omeglePub": 1364, "omegleRed": 1273, "monkeyChat": 362}},
-    {"date": "2026-10-29", "values": {"xmegle": 5402, "omewin": 1061, "titispin": 624, "juzzy_fun": 370, "Hotmegle": 1838, "Flimster": 601, "omeglePub": 1403, "omegleRed": 852, "monkeyChat": 315}},
-    {"date": "2026-10-30", "values": {"xmegle": 4795, "omewin": 856, "titispin": 610, "juzzy_fun": 314, "Hotmegle": 1708, "Flimster": 591, "omeglePub": 1471, "omegleRed": 847, "monkeyChat": 296}},
-    {"date": "2026-10-31", "values": {"xmegle": 4640, "omewin": 810, "titispin": 701, "juzzy_fun": 304, "Hotmegle": 1474, "Flimster": 550, "omeglePub": 1450, "omegleRed": 606, "monkeyChat": 290}},
-    {"date": "2026-11-01", "values": {"xmegle": 4788, "omewin": 738, "titispin": 867, "juzzy_fun": 340, "Hotmegle": 1578, "Flimster": 703, "omeglePub": 1576, "omegleRed": 785, "monkeyChat": 226}},
-    {"date": "2026-11-02", "values": {"xmegle": 5049, "omewin": 709, "titispin": 823, "juzzy_fun": 324, "Hotmegle": 1681, "Flimster": 687, "omeglePub": 1647, "omegleRed": 762, "monkeyChat": 344}},
-    {"date": "2026-11-03", "values": {"xmegle": 5525, "omewin": 832, "titispin": 880, "juzzy_fun": 347, "Hotmegle": 1915, "Flimster": 758, "omeglePub": 1602, "omegleRed": 839, "monkeyChat": 324}},
-    {"date": "2026-11-04", "values": {"xmegle": 4946, "omewin": 690, "titispin": 852, "juzzy_fun": 295, "Hotmegle": 1748, "Flimster": 746, "omeglePub": 1625, "omegleRed": 852, "monkeyChat": 313}},
-    {"date": "2026-11-05", "values": {"xmegle": 4818, "omewin": 629, "titispin": 915, "juzzy_fun": 332, "Hotmegle": 1748, "Flimster": 746, "omeglePub": 1479, "omegleRed": 826, "monkeyChat": 366}},
-    {"date": "2026-11-06", "values": {"xmegle": 4681, "omewin": 535, "titispin": 748, "juzzy_fun": 279, "Hotmegle": 1676, "Flimster": 769, "omeglePub": 1451, "omegleRed": 892, "monkeyChat": 256}},
-    {"date": "2026-11-07", "values": {"xmegle": 4807, "omewin": 614, "titispin": 770, "juzzy_fun": 301, "Hotmegle": 1694, "Flimster": 772, "omeglePub": 2041, "omegleRed": 820, "monkeyChat": 220}},
-    {"date": "2026-11-08", "values": {"xmegle": 4878, "omewin": 742, "titispin": 821, "juzzy_fun": 357, "Hotmegle": 1776, "Flimster": 744, "omeglePub": 2109, "omegleRed": 803, "monkeyChat": 260}},
-    {"date": "2026-11-09", "values": {"xmegle": 4982, "omewin": 786, "titispin": 909, "juzzy_fun": 418, "Hotmegle": 1452, "Flimster": 830, "omeglePub": 1835, "omegleRed": 1070, "monkeyChat": 282}},
-    {"date": "2026-11-10", "values": {"xmegle": 4896, "omewin": 755, "titispin": 954, "juzzy_fun": 241, "Hotmegle": 1540, "Flimster": 809, "omeglePub": 1552, "omegleRed": 1097, "monkeyChat": 211}},
-    {"date": "2026-11-11", "values": {"xmegle": 5853, "omewin": 747, "titispin": 1078, "juzzy_fun": 425, "Hotmegle": 2551, "Flimster": 971, "omeglePub": 1875, "omegleRed": 1212, "monkeyChat": 305}},
-    {"date": "2026-11-12", "values": {"xmegle": 5350, "omewin": 663, "titispin": 881, "juzzy_fun": 369, "Hotmegle": 2581, "Flimster": 812, "omeglePub": 2061, "omegleRed": 1017, "monkeyChat": 300}},
-    {"date": "2026-11-13", "values": {"xmegle": 5238, "omewin": 704, "titispin": 724, "juzzy_fun": 337, "Hotmegle": 2569, "Flimster": 904, "omeglePub": 2357, "omegleRed": 977, "monkeyChat": 303}},
-    {"date": "2026-11-14", "values": {"xmegle": 5641, "omewin": 694, "titispin": 802, "juzzy_fun": 328, "Hotmegle": 2726, "Flimster": 888, "omeglePub": 2790, "omegleRed": 1096, "monkeyChat": 332}},
-    {"date": "2026-11-15", "values": {"xmegle": 5834, "omewin": 734, "titispin": 917, "juzzy_fun": 376, "Hotmegle": 2391, "Flimster": 967, "omeglePub": 3013, "omegleRed": 1006, "monkeyChat": 394}},
-    {"date": "2026-11-16", "values": {"xmegle": 5810, "omewin": 750, "titispin": 833, "juzzy_fun": 347, "Hotmegle": 1704, "Flimster": 957, "omeglePub": 2717, "omegleRed": 1127, "monkeyChat": 337}},
-    {"date": "2026-11-17", "values": {"xmegle": 5562, "omewin": 716, "titispin": 886, "juzzy_fun": 365, "Hotmegle": 1629, "Flimster": 919, "omeglePub": 2942, "omegleRed": 1005, "monkeyChat": 422}},
-    {"date": "2026-11-18", "values": {"xmegle": 5433, "omewin": 837, "titispin": 942, "juzzy_fun": 372, "Hotmegle": 1669, "Flimster": 867, "omeglePub": 3447, "omegleRed": 1101, "monkeyChat": 516}},
-    {"date": "2026-11-19", "values": {"xmegle": 5409, "omewin": 729, "titispin": 1112, "juzzy_fun": 502, "Hotmegle": 1662, "Flimster": 851, "omeglePub": 3291, "omegleRed": 1111, "monkeyChat": 546}},
-    {"date": "2026-11-20", "values": {"xmegle": 5097, "omewin": 730, "titispin": 847, "juzzy_fun": 414, "Hotmegle": 1515, "Flimster": 800, "omeglePub": 3257, "omegleRed": 1358, "monkeyChat": 735}},
-    {"date": "2026-11-21", "values": {"xmegle": 5391, "omewin": 677, "titispin": 822, "juzzy_fun": 431, "Hotmegle": 1653, "Flimster": 917, "omeglePub": 3713, "omegleRed": 1449, "monkeyChat": 575}},
-    {"date": "2026-11-22", "values": {"xmegle": 5348, "omewin": 825, "titispin": 1085, "juzzy_fun": 534, "Hotmegle": 1549, "Flimster": 1029, "omeglePub": 3464, "omegleRed": 1563, "monkeyChat": 548}},
-    {"date": "2026-11-23", "values": {"xmegle": 5315, "omewin": 822, "titispin": 1057, "juzzy_fun": 457, "Hotmegle": 1534, "Flimster": 977, "omeglePub": 3279, "omegleRed": 1563, "monkeyChat": 535}},
-    {"date": "2026-11-24", "values": {"xmegle": 5658, "omewin": 780, "titispin": 1047, "juzzy_fun": 309, "Hotmegle": 1639, "Flimster": 922, "omeglePub": 3447, "omegleRed": 1532, "monkeyChat": 529}},
-    {"date": "2026-11-25", "values": {"xmegle": 5369, "omewin": 677, "titispin": 917, "juzzy_fun": 381, "Hotmegle": 1621, "Flimster": 935, "omeglePub": 3321, "omegleRed": 1748, "monkeyChat": 496}},
-    {"date": "2026-11-26", "values": {"xmegle": 5111, "omewin": 578, "titispin": 814, "juzzy_fun": 355, "Hotmegle": 1549, "Flimster": 828, "omeglePub": 3687, "omegleRed": 1505, "monkeyChat": 392}},
-    {"date": "2026-11-27", "values": {"xmegle": 4959, "omewin": 656, "titispin": 850, "juzzy_fun": 344, "Hotmegle": 1573, "Flimster": 792, "omeglePub": 4974, "omegleRed": 1485, "monkeyChat": 519}},
-    {"date": "2026-11-28", "values": {"xmegle": 5169, "omewin": 705, "titispin": 923, "juzzy_fun": 457, "Hotmegle": 1851, "Flimster": 928, "omeglePub": 4946, "omegleRed": 1542, "monkeyChat": 587}},
-    {"date": "2026-11-29", "values": {"xmegle": 5138, "omewin": 760, "titispin": 942, "juzzy_fun": 460, "Hotmegle": 1782, "Flimster": 982, "omeglePub": 5855, "omegleRed": 1681, "monkeyChat": 466}},
-    {"date": "2026-11-30", "values": {"xmegle": 5855, "omewin": 778, "titispin": 978, "juzzy_fun": 369, "Hotmegle": 1715, "Flimster": 1210, "omeglePub": 5109, "omegleRed": 1633, "monkeyChat": 464}},
-    {"date": "2026-12-01", "values": {"xmegle": 5456, "omewin": 698, "titispin": 909, "juzzy_fun": 354, "Hotmegle": 1685, "Flimster": 1406, "omeglePub": 4803, "omegleRed": 1498, "monkeyChat": 472}},
-    {"date": "2026-12-02", "values": {"xmegle": 4931, "omewin": 666, "titispin": 826, "juzzy_fun": 316, "Hotmegle": 1630, "Flimster": 1311, "omeglePub": 4480, "omegleRed": 1537, "monkeyChat": 308}},
-    {"date": "2026-12-03", "values": {"xmegle": 3534, "omewin": 590, "titispin": 679, "juzzy_fun": 320, "Hotmegle": 1608, "Flimster": 1477, "omeglePub": 4835, "omegleRed": 1621, "monkeyChat": 325}},
-    {"date": "2026-12-04", "values": {"xmegle": 1700, "omewin": 658, "titispin": 288, "juzzy_fun": 326, "Hotmegle": 1681, "Flimster": 1481, "omeglePub": 5328, "omegleRed": 1670, "monkeyChat": 412}},
-    {"date": "2026-12-05", "values": {"xmegle": 4435, "omewin": 886, "titispin": 700, "juzzy_fun": 332, "Hotmegle": 1670, "Flimster": 1434, "omeglePub": 5524, "omegleRed": 1545, "monkeyChat": 323}},
-    {"date": "2026-12-06", "values": {"xmegle": 4665, "omewin": 978, "titispin": 777, "juzzy_fun": 289, "Hotmegle": 2023, "Flimster": 1457, "omeglePub": 5530, "omegleRed": 1585, "monkeyChat": 355}},
-    {"date": "2026-12-07", "values": {"xmegle": 4616, "omewin": 831, "titispin": 749, "juzzy_fun": 267, "Hotmegle": 1883, "Flimster": 1522, "omeglePub": 5439, "omegleRed": 1640, "monkeyChat": 299}},
-    {"date": "2026-12-08", "values": {"xmegle": 4668, "omewin": 938, "titispin": 785, "juzzy_fun": 239, "Hotmegle": 1740, "Flimster": 1386, "omeglePub": 5978, "omegleRed": 1635, "monkeyChat": 262}},
-    {"date": "2026-12-09", "values": {"xmegle": 5348, "omewin": 789, "titispin": 606, "juzzy_fun": 292, "Hotmegle": 1944, "Flimster": 1304, "omeglePub": 7451, "omegleRed": 1503, "monkeyChat": 233}},
-    {"date": "2026-12-10", "values": {"xmegle": 5667, "omewin": 752, "titispin": 556, "juzzy_fun": 329, "Hotmegle": 2079, "Flimster": 1332, "omeglePub": 7119, "omegleRed": 1777, "monkeyChat": 276}},
-    {"date": "2026-12-11", "values": {"xmegle": 5520, "omewin": 1059, "titispin": 597, "juzzy_fun": 360, "Hotmegle": 2332, "Flimster": 1233, "omeglePub": 7506, "omegleRed": 1765, "monkeyChat": 298}},
-    {"date": "2026-12-12", "values": {"xmegle": 5222, "omewin": 1205, "titispin": 623, "juzzy_fun": 411, "Hotmegle": 2601, "Flimster": 1378, "omeglePub": 8186, "omegleRed": 1702, "monkeyChat": 307}},
-    {"date": "2026-12-13", "values": {"xmegle": 5489, "omewin": 1318, "titispin": 646, "juzzy_fun": 435, "Hotmegle": 3028, "Flimster": 1567, "omeglePub": 8089, "omegleRed": 1746, "monkeyChat": 265}},
-    {"date": "2026-12-14", "values": {"xmegle": 5783, "omewin": 1308, "titispin": 667, "juzzy_fun": 447, "Hotmegle": 3263, "Flimster": 1681, "omeglePub": 7190, "omegleRed": 2000, "monkeyChat": 320}},
-    {"date": "2026-12-15", "values": {"xmegle": 6292, "omewin": 1485, "titispin": 643, "juzzy_fun": 421, "Hotmegle": 2828, "Flimster": 1510, "omeglePub": 6918, "omegleRed": 1806, "monkeyChat": 410}},
-    {"date": "2026-12-16", "values": {"xmegle": 6323, "omewin": 1399, "titispin": 598, "juzzy_fun": 523, "Hotmegle": 2532, "Flimster": 1478, "omeglePub": 7738, "omegleRed": 1636, "monkeyChat": 411}},
-    {"date": "2026-12-17", "values": {"xmegle": 6448, "omewin": 1094, "titispin": 632, "juzzy_fun": 461, "Hotmegle": 2550, "Flimster": 1522, "omeglePub": 6983, "omegleRed": 1788, "monkeyChat": 453}},
-    {"date": "2026-12-18", "values": {"xmegle": 7254, "omewin": 1126, "titispin": 565, "juzzy_fun": 476, "Hotmegle": 2874, "Flimster": 1399, "omeglePub": 6138, "omegleRed": 1596, "monkeyChat": 499}},
-    {"date": "2026-12-19", "values": {"xmegle": 7049, "omewin": 1095, "titispin": 558, "juzzy_fun": 373, "Hotmegle": 2648, "Flimster": 1416, "omeglePub": 6687, "omegleRed": 1721, "monkeyChat": 338}},
-    {"date": "2026-12-20", "values": {"xmegle": 6811, "omewin": 1169, "titispin": 607, "juzzy_fun": 493, "Hotmegle": 3097, "Flimster": 1655, "omeglePub": 7156, "omegleRed": 1680, "monkeyChat": 418}},
-    {"date": "2026-12-21", "values": {"xmegle": 7239, "omewin": 1093, "titispin": 621, "juzzy_fun": 436, "Hotmegle": 2781, "Flimster": 1767, "omeglePub": 7070, "omegleRed": 1829, "monkeyChat": 478}}
+    {
+      "date": "2026-08-29",
+      "values": {
+        "xmegle": 3468,
+        "omewin": 1751,
+        "titispin": 857,
+        "juzzy_fun": 220,
+        "Hotmegle": 3467,
+        "Flimster": null,
+        "omeglePub": 743,
+        "omegleRed": 923,
+        "monkeyChat": 106
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "values": {
+        "xmegle": 3605,
+        "omewin": 1716,
+        "titispin": 968,
+        "juzzy_fun": 272,
+        "Hotmegle": 3213,
+        "Flimster": null,
+        "omeglePub": 1273,
+        "omegleRed": 892,
+        "monkeyChat": 113
+      }
+    },
+    {
+      "date": "2026-08-31",
+      "values": {
+        "xmegle": 4435,
+        "omewin": 1680,
+        "titispin": 996,
+        "juzzy_fun": 210,
+        "Hotmegle": 3052,
+        "Flimster": null,
+        "omeglePub": 1519,
+        "omegleRed": 998,
+        "monkeyChat": 118
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "values": {
+        "xmegle": 4081,
+        "omewin": 1485,
+        "titispin": 924,
+        "juzzy_fun": 201,
+        "Hotmegle": 2849,
+        "Flimster": null,
+        "omeglePub": 1472,
+        "omegleRed": 912,
+        "monkeyChat": 117
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "values": {
+        "xmegle": 4062,
+        "omewin": 1602,
+        "titispin": 1026,
+        "juzzy_fun": 201,
+        "Hotmegle": 2810,
+        "Flimster": null,
+        "omeglePub": 1319,
+        "omegleRed": 844,
+        "monkeyChat": 139
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "values": {
+        "xmegle": 3803,
+        "omewin": 1463,
+        "titispin": 1025,
+        "juzzy_fun": 240,
+        "Hotmegle": 2751,
+        "Flimster": null,
+        "omeglePub": 1510,
+        "omegleRed": 935,
+        "monkeyChat": 141
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "values": {
+        "xmegle": 3920,
+        "omewin": 1330,
+        "titispin": 979,
+        "juzzy_fun": 266,
+        "Hotmegle": 2964,
+        "Flimster": null,
+        "omeglePub": 1454,
+        "omegleRed": 945,
+        "monkeyChat": 123
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "values": {
+        "xmegle": 4129,
+        "omewin": 1541,
+        "titispin": 1062,
+        "juzzy_fun": 253,
+        "Hotmegle": 2873,
+        "Flimster": null,
+        "omeglePub": 1645,
+        "omegleRed": 943,
+        "monkeyChat": 116
+      }
+    },
+    {
+      "date": "2026-09-06",
+      "values": {
+        "xmegle": 3935,
+        "omewin": 1711,
+        "titispin": 1250,
+        "juzzy_fun": 291,
+        "Hotmegle": 2856,
+        "Flimster": null,
+        "omeglePub": 1737,
+        "omegleRed": 938,
+        "monkeyChat": 105
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "values": {
+        "xmegle": 5361,
+        "omewin": 1636,
+        "titispin": 1116,
+        "juzzy_fun": 240,
+        "Hotmegle": 2765,
+        "Flimster": null,
+        "omeglePub": 1535,
+        "omegleRed": 891,
+        "monkeyChat": 92
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "values": {
+        "xmegle": 5361,
+        "omewin": 1664,
+        "titispin": 1249,
+        "juzzy_fun": 252,
+        "Hotmegle": 2782,
+        "Flimster": null,
+        "omeglePub": 1125,
+        "omegleRed": 912,
+        "monkeyChat": 104
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "values": {
+        "xmegle": 4237,
+        "omewin": 1569,
+        "titispin": 1160,
+        "juzzy_fun": 273,
+        "Hotmegle": 2958,
+        "Flimster": null,
+        "omeglePub": 1090,
+        "omegleRed": 806,
+        "monkeyChat": 74
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "values": {
+        "xmegle": 3928,
+        "omewin": 1487,
+        "titispin": 1138,
+        "juzzy_fun": 259,
+        "Hotmegle": 2995,
+        "Flimster": null,
+        "omeglePub": 914,
+        "omegleRed": 785,
+        "monkeyChat": 86
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "values": {
+        "xmegle": 3760,
+        "omewin": 1275,
+        "titispin": 1157,
+        "juzzy_fun": 261,
+        "Hotmegle": 2768,
+        "Flimster": null,
+        "omeglePub": 864,
+        "omegleRed": 900,
+        "monkeyChat": 63
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "values": {
+        "xmegle": 3801,
+        "omewin": 1306,
+        "titispin": 1263,
+        "juzzy_fun": 301,
+        "Hotmegle": 2619,
+        "Flimster": 3,
+        "omeglePub": 953,
+        "omegleRed": 849,
+        "monkeyChat": 69
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "values": {
+        "xmegle": 4059,
+        "omewin": 1362,
+        "titispin": 1401,
+        "juzzy_fun": 291,
+        "Hotmegle": 2672,
+        "Flimster": 4,
+        "omeglePub": 989,
+        "omegleRed": 863,
+        "monkeyChat": 85
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "values": {
+        "xmegle": 3971,
+        "omewin": 1542,
+        "titispin": 1280,
+        "juzzy_fun": 306,
+        "Hotmegle": 2745,
+        "Flimster": 4,
+        "omeglePub": 869,
+        "omegleRed": 873,
+        "monkeyChat": 101
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "values": {
+        "xmegle": 3884,
+        "omewin": 1370,
+        "titispin": 1420,
+        "juzzy_fun": 352,
+        "Hotmegle": 2809,
+        "Flimster": 21,
+        "omeglePub": 816,
+        "omegleRed": 933,
+        "monkeyChat": 94
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "values": {
+        "xmegle": 4590,
+        "omewin": 1388,
+        "titispin": 1296,
+        "juzzy_fun": 327,
+        "Hotmegle": 2620,
+        "Flimster": 70,
+        "omeglePub": 900,
+        "omegleRed": 1092,
+        "monkeyChat": 157
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "values": {
+        "xmegle": 4184,
+        "omewin": 1435,
+        "titispin": 1349,
+        "juzzy_fun": 308,
+        "Hotmegle": 2532,
+        "Flimster": 55,
+        "omeglePub": 875,
+        "omegleRed": 1030,
+        "monkeyChat": 194
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "values": {
+        "xmegle": 3793,
+        "omewin": 1292,
+        "titispin": 1266,
+        "juzzy_fun": 305,
+        "Hotmegle": 2563,
+        "Flimster": 92,
+        "omeglePub": 845,
+        "omegleRed": 897,
+        "monkeyChat": 209
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "values": {
+        "xmegle": 3895,
+        "omewin": 1458,
+        "titispin": 1193,
+        "juzzy_fun": 314,
+        "Hotmegle": 2859,
+        "Flimster": 112,
+        "omeglePub": 1171,
+        "omegleRed": 927,
+        "monkeyChat": 150
+      }
+    },
+    {
+      "date": "2026-09-20",
+      "values": {
+        "xmegle": 3951,
+        "omewin": 1444,
+        "titispin": 1314,
+        "juzzy_fun": 433,
+        "Hotmegle": 2829,
+        "Flimster": 126,
+        "omeglePub": 1262,
+        "omegleRed": 873,
+        "monkeyChat": 201
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "values": {
+        "xmegle": 4046,
+        "omewin": 1375,
+        "titispin": 1457,
+        "juzzy_fun": 433,
+        "Hotmegle": 3103,
+        "Flimster": 128,
+        "omeglePub": 1185,
+        "omegleRed": 809,
+        "monkeyChat": 196
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "values": {
+        "xmegle": 4060,
+        "omewin": 1340,
+        "titispin": 1262,
+        "juzzy_fun": 431,
+        "Hotmegle": 3171,
+        "Flimster": 110,
+        "omeglePub": 1121,
+        "omegleRed": 900,
+        "monkeyChat": 177
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "values": {
+        "xmegle": 3838,
+        "omewin": 1189,
+        "titispin": 1237,
+        "juzzy_fun": 369,
+        "Hotmegle": 2935,
+        "Flimster": 139,
+        "omeglePub": 1260,
+        "omegleRed": 837,
+        "monkeyChat": 164
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "values": {
+        "xmegle": 3908,
+        "omewin": 1236,
+        "titispin": 1288,
+        "juzzy_fun": 425,
+        "Hotmegle": 2560,
+        "Flimster": 164,
+        "omeglePub": 1174,
+        "omegleRed": 940,
+        "monkeyChat": 163
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "values": {
+        "xmegle": 3950,
+        "omewin": 1136,
+        "titispin": 1172,
+        "juzzy_fun": 371,
+        "Hotmegle": 2468,
+        "Flimster": 194,
+        "omeglePub": 1193,
+        "omegleRed": 918,
+        "monkeyChat": 188
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "values": {
+        "xmegle": 3623,
+        "omewin": 1070,
+        "titispin": 1063,
+        "juzzy_fun": 390,
+        "Hotmegle": 2307,
+        "Flimster": 152,
+        "omeglePub": 1275,
+        "omegleRed": 897,
+        "monkeyChat": 220
+      }
+    },
+    {
+      "date": "2026-09-27",
+      "values": {
+        "xmegle": 4242,
+        "omewin": 1021,
+        "titispin": 1356,
+        "juzzy_fun": 474,
+        "Hotmegle": 2648,
+        "Flimster": 176,
+        "omeglePub": 1335,
+        "omegleRed": 971,
+        "monkeyChat": 226
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "values": {
+        "xmegle": 4283,
+        "omewin": 1131,
+        "titispin": 1265,
+        "juzzy_fun": 669,
+        "Hotmegle": 2748,
+        "Flimster": 190,
+        "omeglePub": 1275,
+        "omegleRed": 1037,
+        "monkeyChat": 227
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "values": {
+        "xmegle": 3914,
+        "omewin": 1071,
+        "titispin": 1246,
+        "juzzy_fun": 533,
+        "Hotmegle": 2487,
+        "Flimster": 240,
+        "omeglePub": 1116,
+        "omegleRed": 1027,
+        "monkeyChat": 239
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "values": {
+        "xmegle": 3928,
+        "omewin": 965,
+        "titispin": 1253,
+        "juzzy_fun": 568,
+        "Hotmegle": 2653,
+        "Flimster": 195,
+        "omeglePub": 1133,
+        "omegleRed": 1113,
+        "monkeyChat": 206
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "values": {
+        "xmegle": 3703,
+        "omewin": 937,
+        "titispin": 1222,
+        "juzzy_fun": 502,
+        "Hotmegle": 2724,
+        "Flimster": 232,
+        "omeglePub": 1190,
+        "omegleRed": 1058,
+        "monkeyChat": 202
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "values": {
+        "xmegle": 3782,
+        "omewin": 903,
+        "titispin": 1062,
+        "juzzy_fun": 506,
+        "Hotmegle": 2753,
+        "Flimster": 235,
+        "omeglePub": 1063,
+        "omegleRed": 1039,
+        "monkeyChat": 179
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "values": {
+        "xmegle": 3881,
+        "omewin": 1056,
+        "titispin": 1238,
+        "juzzy_fun": 521,
+        "Hotmegle": 2826,
+        "Flimster": 274,
+        "omeglePub": 1037,
+        "omegleRed": 1130,
+        "monkeyChat": 244
+      }
+    },
+    {
+      "date": "2026-10-04",
+      "values": {
+        "xmegle": 5156,
+        "omewin": 1207,
+        "titispin": 1242,
+        "juzzy_fun": 476,
+        "Hotmegle": 2885,
+        "Flimster": 386,
+        "omeglePub": 957,
+        "omegleRed": 1196,
+        "monkeyChat": 273
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "values": {
+        "xmegle": 5217,
+        "omewin": 1156,
+        "titispin": 1211,
+        "juzzy_fun": 577,
+        "Hotmegle": 2941,
+        "Flimster": 389,
+        "omeglePub": 909,
+        "omegleRed": 1050,
+        "monkeyChat": 316
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "values": {
+        "xmegle": 5015,
+        "omewin": 959,
+        "titispin": 1088,
+        "juzzy_fun": 463,
+        "Hotmegle": 2691,
+        "Flimster": 289,
+        "omeglePub": 873,
+        "omegleRed": 975,
+        "monkeyChat": 269
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "values": {
+        "xmegle": 5065,
+        "omewin": 913,
+        "titispin": 1097,
+        "juzzy_fun": 470,
+        "Hotmegle": 2746,
+        "Flimster": 306,
+        "omeglePub": 893,
+        "omegleRed": 1113,
+        "monkeyChat": 356
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "values": {
+        "xmegle": 4022,
+        "omewin": 991,
+        "titispin": 959,
+        "juzzy_fun": 445,
+        "Hotmegle": 2526,
+        "Flimster": 253,
+        "omeglePub": 775,
+        "omegleRed": 1175,
+        "monkeyChat": 272
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "values": {
+        "xmegle": 4085,
+        "omewin": 882,
+        "titispin": 922,
+        "juzzy_fun": 422,
+        "Hotmegle": 2476,
+        "Flimster": 239,
+        "omeglePub": 806,
+        "omegleRed": 1132,
+        "monkeyChat": 248
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "values": {
+        "xmegle": 4718,
+        "omewin": 892,
+        "titispin": 828,
+        "juzzy_fun": 428,
+        "Hotmegle": 2357,
+        "Flimster": 215,
+        "omeglePub": 743,
+        "omegleRed": 997,
+        "monkeyChat": 320
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "values": {
+        "xmegle": 4524,
+        "omewin": 1002,
+        "titispin": 969,
+        "juzzy_fun": 418,
+        "Hotmegle": 2378,
+        "Flimster": 281,
+        "omeglePub": 777,
+        "omegleRed": 1011,
+        "monkeyChat": 299
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "values": {
+        "xmegle": 3954,
+        "omewin": 1018,
+        "titispin": 952,
+        "juzzy_fun": 385,
+        "Hotmegle": 2413,
+        "Flimster": 339,
+        "omeglePub": 903,
+        "omegleRed": 1194,
+        "monkeyChat": 296
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "values": {
+        "xmegle": 5148,
+        "omewin": 1010,
+        "titispin": 944,
+        "juzzy_fun": 382,
+        "Hotmegle": 2448,
+        "Flimster": 366,
+        "omeglePub": 983,
+        "omegleRed": 1149,
+        "monkeyChat": 339
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "values": {
+        "xmegle": 5218,
+        "omewin": 961,
+        "titispin": 925,
+        "juzzy_fun": 373,
+        "Hotmegle": 2390,
+        "Flimster": 318,
+        "omeglePub": 866,
+        "omegleRed": 1243,
+        "monkeyChat": 314
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "values": {
+        "xmegle": 4901,
+        "omewin": 890,
+        "titispin": 1047,
+        "juzzy_fun": 397,
+        "Hotmegle": 2469,
+        "Flimster": 354,
+        "omeglePub": 949,
+        "omegleRed": 1213,
+        "monkeyChat": 239
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "values": {
+        "xmegle": 4559,
+        "omewin": 841,
+        "titispin": 712,
+        "juzzy_fun": 287,
+        "Hotmegle": 2482,
+        "Flimster": 395,
+        "omeglePub": 856,
+        "omegleRed": 1096,
+        "monkeyChat": 224
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "values": {
+        "xmegle": 4184,
+        "omewin": 790,
+        "titispin": 450,
+        "juzzy_fun": 219,
+        "Hotmegle": 2588,
+        "Flimster": 218,
+        "omeglePub": 913,
+        "omegleRed": 1074,
+        "monkeyChat": 191
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "values": {
+        "xmegle": 4292,
+        "omewin": 988,
+        "titispin": 496,
+        "juzzy_fun": 186,
+        "Hotmegle": 2618,
+        "Flimster": 274,
+        "omeglePub": 913,
+        "omegleRed": 1264,
+        "monkeyChat": 208
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "values": {
+        "xmegle": 4600,
+        "omewin": 1193,
+        "titispin": 588,
+        "juzzy_fun": 178,
+        "Hotmegle": 2609,
+        "Flimster": 319,
+        "omeglePub": 901,
+        "omegleRed": 1135,
+        "monkeyChat": 226
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "values": {
+        "xmegle": 4472,
+        "omewin": 962,
+        "titispin": 566,
+        "juzzy_fun": 184,
+        "Hotmegle": 2448,
+        "Flimster": 349,
+        "omeglePub": 847,
+        "omegleRed": 1188,
+        "monkeyChat": 188
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "values": {
+        "xmegle": 4574,
+        "omewin": 806,
+        "titispin": 528,
+        "juzzy_fun": 209,
+        "Hotmegle": 2557,
+        "Flimster": 454,
+        "omeglePub": 864,
+        "omegleRed": 1209,
+        "monkeyChat": 299
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "values": {
+        "xmegle": 4576,
+        "omewin": 773,
+        "titispin": 614,
+        "juzzy_fun": 222,
+        "Hotmegle": 2675,
+        "Flimster": 465,
+        "omeglePub": 931,
+        "omegleRed": 1137,
+        "monkeyChat": 221
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "values": {
+        "xmegle": 4986,
+        "omewin": 893,
+        "titispin": 567,
+        "juzzy_fun": 257,
+        "Hotmegle": 2801,
+        "Flimster": 509,
+        "omeglePub": 1011,
+        "omegleRed": 1086,
+        "monkeyChat": 304
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "values": {
+        "xmegle": 4845,
+        "omewin": 1475,
+        "titispin": 603,
+        "juzzy_fun": 257,
+        "Hotmegle": 2909,
+        "Flimster": 464,
+        "omeglePub": 1046,
+        "omegleRed": 1178,
+        "monkeyChat": 320
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "values": {
+        "xmegle": 4905,
+        "omewin": 1291,
+        "titispin": 608,
+        "juzzy_fun": 271,
+        "Hotmegle": 1630,
+        "Flimster": 635,
+        "omeglePub": 951,
+        "omegleRed": 1164,
+        "monkeyChat": 276
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "values": {
+        "xmegle": 5076,
+        "omewin": 888,
+        "titispin": 633,
+        "juzzy_fun": 275,
+        "Hotmegle": 1674,
+        "Flimster": 640,
+        "omeglePub": 1199,
+        "omegleRed": 1451,
+        "monkeyChat": 318
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "values": {
+        "xmegle": 5122,
+        "omewin": 953,
+        "titispin": 671,
+        "juzzy_fun": 271,
+        "Hotmegle": 1628,
+        "Flimster": 738,
+        "omeglePub": 1227,
+        "omegleRed": 1441,
+        "monkeyChat": 374
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "values": {
+        "xmegle": 5178,
+        "omewin": 1075,
+        "titispin": 759,
+        "juzzy_fun": 313,
+        "Hotmegle": 1691,
+        "Flimster": 861,
+        "omeglePub": 1364,
+        "omegleRed": 1273,
+        "monkeyChat": 362
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "values": {
+        "xmegle": 5402,
+        "omewin": 1061,
+        "titispin": 624,
+        "juzzy_fun": 370,
+        "Hotmegle": 1838,
+        "Flimster": 601,
+        "omeglePub": 1403,
+        "omegleRed": 852,
+        "monkeyChat": 315
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "values": {
+        "xmegle": 4795,
+        "omewin": 856,
+        "titispin": 610,
+        "juzzy_fun": 314,
+        "Hotmegle": 1708,
+        "Flimster": 591,
+        "omeglePub": 1471,
+        "omegleRed": 847,
+        "monkeyChat": 296
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "values": {
+        "xmegle": 4640,
+        "omewin": 810,
+        "titispin": 701,
+        "juzzy_fun": 304,
+        "Hotmegle": 1474,
+        "Flimster": 550,
+        "omeglePub": 1450,
+        "omegleRed": 606,
+        "monkeyChat": 290
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "values": {
+        "xmegle": 4788,
+        "omewin": 738,
+        "titispin": 867,
+        "juzzy_fun": 340,
+        "Hotmegle": 1578,
+        "Flimster": 703,
+        "omeglePub": 1576,
+        "omegleRed": 785,
+        "monkeyChat": 226
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "values": {
+        "xmegle": 5049,
+        "omewin": 709,
+        "titispin": 823,
+        "juzzy_fun": 324,
+        "Hotmegle": 1681,
+        "Flimster": 687,
+        "omeglePub": 1647,
+        "omegleRed": 762,
+        "monkeyChat": 344
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "values": {
+        "xmegle": 5525,
+        "omewin": 832,
+        "titispin": 880,
+        "juzzy_fun": 347,
+        "Hotmegle": 1915,
+        "Flimster": 758,
+        "omeglePub": 1602,
+        "omegleRed": 839,
+        "monkeyChat": 324
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "values": {
+        "xmegle": 4946,
+        "omewin": 690,
+        "titispin": 852,
+        "juzzy_fun": 295,
+        "Hotmegle": 1748,
+        "Flimster": 746,
+        "omeglePub": 1625,
+        "omegleRed": 852,
+        "monkeyChat": 313
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "values": {
+        "xmegle": 4818,
+        "omewin": 629,
+        "titispin": 915,
+        "juzzy_fun": 332,
+        "Hotmegle": 1748,
+        "Flimster": 746,
+        "omeglePub": 1479,
+        "omegleRed": 826,
+        "monkeyChat": 366
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "values": {
+        "xmegle": 4681,
+        "omewin": 535,
+        "titispin": 748,
+        "juzzy_fun": 279,
+        "Hotmegle": 1676,
+        "Flimster": 769,
+        "omeglePub": 1451,
+        "omegleRed": 892,
+        "monkeyChat": 256
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "values": {
+        "xmegle": 4807,
+        "omewin": 614,
+        "titispin": 770,
+        "juzzy_fun": 301,
+        "Hotmegle": 1694,
+        "Flimster": 772,
+        "omeglePub": 2041,
+        "omegleRed": 820,
+        "monkeyChat": 220
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "values": {
+        "xmegle": 4878,
+        "omewin": 742,
+        "titispin": 821,
+        "juzzy_fun": 357,
+        "Hotmegle": 1776,
+        "Flimster": 744,
+        "omeglePub": 2109,
+        "omegleRed": 803,
+        "monkeyChat": 260
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "values": {
+        "xmegle": 4982,
+        "omewin": 786,
+        "titispin": 909,
+        "juzzy_fun": 418,
+        "Hotmegle": 1452,
+        "Flimster": 830,
+        "omeglePub": 1835,
+        "omegleRed": 1070,
+        "monkeyChat": 282
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "values": {
+        "xmegle": 4896,
+        "omewin": 755,
+        "titispin": 954,
+        "juzzy_fun": 241,
+        "Hotmegle": 1540,
+        "Flimster": 809,
+        "omeglePub": 1552,
+        "omegleRed": 1097,
+        "monkeyChat": 211
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "values": {
+        "xmegle": 5853,
+        "omewin": 747,
+        "titispin": 1078,
+        "juzzy_fun": 425,
+        "Hotmegle": 2551,
+        "Flimster": 971,
+        "omeglePub": 1875,
+        "omegleRed": 1212,
+        "monkeyChat": 305
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "values": {
+        "xmegle": 5350,
+        "omewin": 663,
+        "titispin": 881,
+        "juzzy_fun": 369,
+        "Hotmegle": 2581,
+        "Flimster": 812,
+        "omeglePub": 2061,
+        "omegleRed": 1017,
+        "monkeyChat": 300
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "values": {
+        "xmegle": 5238,
+        "omewin": 704,
+        "titispin": 724,
+        "juzzy_fun": 337,
+        "Hotmegle": 2569,
+        "Flimster": 904,
+        "omeglePub": 2357,
+        "omegleRed": 977,
+        "monkeyChat": 303
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "values": {
+        "xmegle": 5641,
+        "omewin": 694,
+        "titispin": 802,
+        "juzzy_fun": 328,
+        "Hotmegle": 2726,
+        "Flimster": 888,
+        "omeglePub": 2790,
+        "omegleRed": 1096,
+        "monkeyChat": 332
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "values": {
+        "xmegle": 5834,
+        "omewin": 734,
+        "titispin": 917,
+        "juzzy_fun": 376,
+        "Hotmegle": 2391,
+        "Flimster": 967,
+        "omeglePub": 3013,
+        "omegleRed": 1006,
+        "monkeyChat": 394
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "values": {
+        "xmegle": 5810,
+        "omewin": 750,
+        "titispin": 833,
+        "juzzy_fun": 347,
+        "Hotmegle": 1704,
+        "Flimster": 957,
+        "omeglePub": 2717,
+        "omegleRed": 1127,
+        "monkeyChat": 337
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "values": {
+        "xmegle": 5562,
+        "omewin": 716,
+        "titispin": 886,
+        "juzzy_fun": 365,
+        "Hotmegle": 1629,
+        "Flimster": 919,
+        "omeglePub": 2942,
+        "omegleRed": 1005,
+        "monkeyChat": 422
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "values": {
+        "xmegle": 5433,
+        "omewin": 837,
+        "titispin": 942,
+        "juzzy_fun": 372,
+        "Hotmegle": 1669,
+        "Flimster": 867,
+        "omeglePub": 3447,
+        "omegleRed": 1101,
+        "monkeyChat": 516
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "values": {
+        "xmegle": 5409,
+        "omewin": 729,
+        "titispin": 1112,
+        "juzzy_fun": 502,
+        "Hotmegle": 1662,
+        "Flimster": 851,
+        "omeglePub": 3291,
+        "omegleRed": 1111,
+        "monkeyChat": 546
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "values": {
+        "xmegle": 5097,
+        "omewin": 730,
+        "titispin": 847,
+        "juzzy_fun": 414,
+        "Hotmegle": 1515,
+        "Flimster": 800,
+        "omeglePub": 3257,
+        "omegleRed": 1358,
+        "monkeyChat": 735
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "values": {
+        "xmegle": 5391,
+        "omewin": 677,
+        "titispin": 822,
+        "juzzy_fun": 431,
+        "Hotmegle": 1653,
+        "Flimster": 917,
+        "omeglePub": 3713,
+        "omegleRed": 1449,
+        "monkeyChat": 575
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "values": {
+        "xmegle": 5348,
+        "omewin": 825,
+        "titispin": 1085,
+        "juzzy_fun": 534,
+        "Hotmegle": 1549,
+        "Flimster": 1029,
+        "omeglePub": 3464,
+        "omegleRed": 1563,
+        "monkeyChat": 548
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "values": {
+        "xmegle": 5315,
+        "omewin": 822,
+        "titispin": 1057,
+        "juzzy_fun": 457,
+        "Hotmegle": 1534,
+        "Flimster": 977,
+        "omeglePub": 3279,
+        "omegleRed": 1563,
+        "monkeyChat": 535
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "values": {
+        "xmegle": 5658,
+        "omewin": 780,
+        "titispin": 1047,
+        "juzzy_fun": 309,
+        "Hotmegle": 1639,
+        "Flimster": 922,
+        "omeglePub": 3447,
+        "omegleRed": 1532,
+        "monkeyChat": 529
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "values": {
+        "xmegle": 5369,
+        "omewin": 677,
+        "titispin": 917,
+        "juzzy_fun": 381,
+        "Hotmegle": 1621,
+        "Flimster": 935,
+        "omeglePub": 3321,
+        "omegleRed": 1748,
+        "monkeyChat": 496
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "values": {
+        "xmegle": 5111,
+        "omewin": 578,
+        "titispin": 814,
+        "juzzy_fun": 355,
+        "Hotmegle": 1549,
+        "Flimster": 828,
+        "omeglePub": 3687,
+        "omegleRed": 1505,
+        "monkeyChat": 392
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "values": {
+        "xmegle": 4959,
+        "omewin": 656,
+        "titispin": 850,
+        "juzzy_fun": 344,
+        "Hotmegle": 1573,
+        "Flimster": 792,
+        "omeglePub": 4974,
+        "omegleRed": 1485,
+        "monkeyChat": 519
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "values": {
+        "xmegle": 5169,
+        "omewin": 705,
+        "titispin": 923,
+        "juzzy_fun": 457,
+        "Hotmegle": 1851,
+        "Flimster": 928,
+        "omeglePub": 4946,
+        "omegleRed": 1542,
+        "monkeyChat": 587
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "values": {
+        "xmegle": 5138,
+        "omewin": 760,
+        "titispin": 942,
+        "juzzy_fun": 460,
+        "Hotmegle": 1782,
+        "Flimster": 982,
+        "omeglePub": 5855,
+        "omegleRed": 1681,
+        "monkeyChat": 466
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "values": {
+        "xmegle": 5855,
+        "omewin": 778,
+        "titispin": 978,
+        "juzzy_fun": 369,
+        "Hotmegle": 1715,
+        "Flimster": 1210,
+        "omeglePub": 5109,
+        "omegleRed": 1633,
+        "monkeyChat": 464
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "values": {
+        "xmegle": 5456,
+        "omewin": 698,
+        "titispin": 909,
+        "juzzy_fun": 354,
+        "Hotmegle": 1685,
+        "Flimster": 1406,
+        "omeglePub": 4803,
+        "omegleRed": 1498,
+        "monkeyChat": 472
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "values": {
+        "xmegle": 4931,
+        "omewin": 666,
+        "titispin": 826,
+        "juzzy_fun": 316,
+        "Hotmegle": 1630,
+        "Flimster": 1311,
+        "omeglePub": 4480,
+        "omegleRed": 1537,
+        "monkeyChat": 308
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "values": {
+        "xmegle": 3534,
+        "omewin": 590,
+        "titispin": 679,
+        "juzzy_fun": 320,
+        "Hotmegle": 1608,
+        "Flimster": 1477,
+        "omeglePub": 4835,
+        "omegleRed": 1621,
+        "monkeyChat": 325
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "values": {
+        "xmegle": 1700,
+        "omewin": 658,
+        "titispin": 288,
+        "juzzy_fun": 326,
+        "Hotmegle": 1681,
+        "Flimster": 1481,
+        "omeglePub": 5328,
+        "omegleRed": 1670,
+        "monkeyChat": 412
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "values": {
+        "xmegle": 4435,
+        "omewin": 886,
+        "titispin": 700,
+        "juzzy_fun": 332,
+        "Hotmegle": 1670,
+        "Flimster": 1434,
+        "omeglePub": 5524,
+        "omegleRed": 1545,
+        "monkeyChat": 323
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "values": {
+        "xmegle": 4665,
+        "omewin": 978,
+        "titispin": 777,
+        "juzzy_fun": 289,
+        "Hotmegle": 2023,
+        "Flimster": 1457,
+        "omeglePub": 5530,
+        "omegleRed": 1585,
+        "monkeyChat": 355
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "values": {
+        "xmegle": 4616,
+        "omewin": 831,
+        "titispin": 749,
+        "juzzy_fun": 267,
+        "Hotmegle": 1883,
+        "Flimster": 1522,
+        "omeglePub": 5439,
+        "omegleRed": 1640,
+        "monkeyChat": 299
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "values": {
+        "xmegle": 4668,
+        "omewin": 938,
+        "titispin": 785,
+        "juzzy_fun": 239,
+        "Hotmegle": 1740,
+        "Flimster": 1386,
+        "omeglePub": 5978,
+        "omegleRed": 1635,
+        "monkeyChat": 262
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "values": {
+        "xmegle": 5348,
+        "omewin": 789,
+        "titispin": 606,
+        "juzzy_fun": 292,
+        "Hotmegle": 1944,
+        "Flimster": 1304,
+        "omeglePub": 7451,
+        "omegleRed": 1503,
+        "monkeyChat": 233
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "values": {
+        "xmegle": 5667,
+        "omewin": 752,
+        "titispin": 556,
+        "juzzy_fun": 329,
+        "Hotmegle": 2079,
+        "Flimster": 1332,
+        "omeglePub": 7119,
+        "omegleRed": 1777,
+        "monkeyChat": 276
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "values": {
+        "xmegle": 5520,
+        "omewin": 1059,
+        "titispin": 597,
+        "juzzy_fun": 360,
+        "Hotmegle": 2332,
+        "Flimster": 1233,
+        "omeglePub": 7506,
+        "omegleRed": 1765,
+        "monkeyChat": 298
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "values": {
+        "xmegle": 5222,
+        "omewin": 1205,
+        "titispin": 623,
+        "juzzy_fun": 411,
+        "Hotmegle": 2601,
+        "Flimster": 1378,
+        "omeglePub": 8186,
+        "omegleRed": 1702,
+        "monkeyChat": 307
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "values": {
+        "xmegle": 5489,
+        "omewin": 1318,
+        "titispin": 646,
+        "juzzy_fun": 435,
+        "Hotmegle": 3028,
+        "Flimster": 1567,
+        "omeglePub": 8089,
+        "omegleRed": 1746,
+        "monkeyChat": 265
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "values": {
+        "xmegle": 5783,
+        "omewin": 1308,
+        "titispin": 667,
+        "juzzy_fun": 447,
+        "Hotmegle": 3263,
+        "Flimster": 1681,
+        "omeglePub": 7190,
+        "omegleRed": 2000,
+        "monkeyChat": 320
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "values": {
+        "xmegle": 6292,
+        "omewin": 1485,
+        "titispin": 643,
+        "juzzy_fun": 421,
+        "Hotmegle": 2828,
+        "Flimster": 1510,
+        "omeglePub": 6918,
+        "omegleRed": 1806,
+        "monkeyChat": 410
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "values": {
+        "xmegle": 6323,
+        "omewin": 1399,
+        "titispin": 598,
+        "juzzy_fun": 523,
+        "Hotmegle": 2532,
+        "Flimster": 1478,
+        "omeglePub": 7738,
+        "omegleRed": 1636,
+        "monkeyChat": 411
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "values": {
+        "xmegle": 6448,
+        "omewin": 1094,
+        "titispin": 632,
+        "juzzy_fun": 461,
+        "Hotmegle": 2550,
+        "Flimster": 1522,
+        "omeglePub": 6983,
+        "omegleRed": 1788,
+        "monkeyChat": 453
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "values": {
+        "xmegle": 7254,
+        "omewin": 1126,
+        "titispin": 565,
+        "juzzy_fun": 476,
+        "Hotmegle": 2874,
+        "Flimster": 1399,
+        "omeglePub": 6138,
+        "omegleRed": 1596,
+        "monkeyChat": 499
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "values": {
+        "xmegle": 7049,
+        "omewin": 1095,
+        "titispin": 558,
+        "juzzy_fun": 373,
+        "Hotmegle": 2648,
+        "Flimster": 1416,
+        "omeglePub": 6687,
+        "omegleRed": 1721,
+        "monkeyChat": 338
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "values": {
+        "xmegle": 6811,
+        "omewin": 1169,
+        "titispin": 607,
+        "juzzy_fun": 493,
+        "Hotmegle": 3097,
+        "Flimster": 1655,
+        "omeglePub": 7156,
+        "omegleRed": 1680,
+        "monkeyChat": 418
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "values": {
+        "xmegle": 10000,
+        "omewin": 1093,
+        "titispin": 621,
+        "juzzy_fun": 436,
+        "Hotmegle": 2781,
+        "Flimster": 1767,
+        "omeglePub": 7070,
+        "omegleRed": 1829,
+        "monkeyChat": 478
+      }
+    }
   ]
 }
